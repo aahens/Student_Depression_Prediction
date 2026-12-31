@@ -1,0 +1,188 @@
+{
+  "model_name": "Logistic Regression",
+  "target": "Depression",
+  "numeric": {
+    "Age": {
+      "min": 18.0,
+      "max": 59.0,
+      "median": 25.0
+    },
+    "Academic_Pressure": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "CGPA": {
+      "min": 5.03,
+      "max": 10.0,
+      "median": 7.77
+    },
+    "Study_Satisfaction": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "Work_Study_Hours": {
+      "min": 0.0,
+      "max": 12.0,
+      "median": 8.0
+    },
+    "Financial_Stress": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 3.0
+    }
+  },
+  "categorical": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Sleep_Duration": [
+      "5-6 hours",
+      "7-8 hours",
+      "Less than 5 hours",
+      "More than 8 hours"
+    ],
+    "Dietary_Habits": [
+      "Healthy",
+      "Moderate",
+      "Unhealthy"
+    ],
+    "Suicidal_Thoughts": [
+      "No",
+      "Yes"
+    ],
+    "Family_History": [
+      "No",
+      "Yes"
+    ]
+  },
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.844,
+      "Precision": 0.857,
+      "Recall": 0.88,
+      "Specificity": 0.792,
+      "F1": 0.868,
+      "ROC-AUC": 0.918
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.84,
+      "Precision": 0.852,
+      "Recall": 0.88,
+      "Specificity": 0.784,
+      "F1": 0.866,
+      "ROC-AUC": 0.904
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.84,
+      "Precision": 0.851,
+      "Recall": 0.881,
+      "Specificity": 0.781,
+      "F1": 0.866,
+      "ROC-AUC": 0.912
+    },
+    {
+      "Model": "KNN",
+      "Accuracy": 0.836,
+      "Precision": 0.837,
+      "Recall": 0.894,
+      "Specificity": 0.754,
+      "F1": 0.865,
+      "ROC-AUC": 0.903
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.826,
+      "Precision": 0.848,
+      "Recall": 0.856,
+      "Specificity": 0.784,
+      "F1": 0.852,
+      "ROC-AUC": 0.895
+    },
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 0.803,
+      "Precision": 0.823,
+      "Recall": 0.845,
+      "Specificity": 0.743,
+      "F1": 0.834,
+      "ROC-AUC": 0.901
+    },
+    {
+      "Model": "Baseline (always majority)",
+      "Accuracy": 0.585,
+      "Precision": 0.585,
+      "Recall": 1.0,
+      "Specificity": 0.0,
+      "F1": 0.739,
+      "ROC-AUC": 0.5
+    }
+  ],
+  "confusion_matrix": [
+    [
+      1831,
+      480
+    ],
+    [
+      392,
+      2872
+    ]
+  ],
+  "importance": [
+    {
+      "Feature": "Suicidal_Thoughts_Yes",
+      "Coefficient": 1.297,
+      "Odds ratio": 3.66
+    },
+    {
+      "Feature": "Suicidal_Thoughts_No",
+      "Coefficient": -1.237,
+      "Odds ratio": 0.29
+    },
+    {
+      "Feature": "Academic_Pressure",
+      "Coefficient": 1.152,
+      "Odds ratio": 3.164
+    },
+    {
+      "Feature": "Financial_Stress",
+      "Coefficient": 0.81,
+      "Odds ratio": 2.249
+    },
+    {
+      "Feature": "Dietary_Habits_Unhealthy",
+      "Coefficient": 0.589,
+      "Odds ratio": 1.802
+    },
+    {
+      "Feature": "Age",
+      "Coefficient": -0.524,
+      "Odds ratio": 0.592
+    },
+    {
+      "Feature": "Dietary_Habits_Healthy",
+      "Coefficient": -0.51,
+      "Odds ratio": 0.6
+    },
+    {
+      "Feature": "Work_Study_Hours",
+      "Coefficient": 0.432,
+      "Odds ratio": 1.54
+    },
+    {
+      "Feature": "Sleep_Duration_Less than 5 hours",
+      "Coefficient": 0.365,
+      "Odds ratio": 1.441
+    },
+    {
+      "Feature": "Study_Satisfaction",
+      "Coefficient": -0.328,
+      "Odds ratio": 0.72
+    }
+  ]
+}
